@@ -65,7 +65,7 @@ var init_icon_art_folder = __esm({
 var package_default;
 var init_package = __esm({
   "package.json"() {
-    package_default = { version: "0.14.0-beta.1" };
+    package_default = { version: "0.14.0" };
   }
 });
 
@@ -1721,8 +1721,8 @@ var init_action_release = __esm({
     "use strict";
     ACTION_REPOSITORY = "plotwork-official/plotwork-action";
     ACTION_RELEASE = {
-      version: "1.9.0",
-      sha: "62c17dfd42c3e67e29de0f6d0adbad6b4831136a"
+      version: "1.10.0",
+      sha: "b052c9b866c0828c5d3d6d21c6c485b2a3a255d5"
     };
     PINNED_ACTION_LINE = `uses: ${ACTION_REPOSITORY}@${ACTION_RELEASE.sha} # v${ACTION_RELEASE.version}`;
   }
@@ -1765,7 +1765,7 @@ var init_view_links = __esm({
     };
     CLI_RELEASE = {
       packageName: "@buun_group/plotwork",
-      version: "0.10.0",
+      version: "0.11.0",
       onNpm: true
     };
     CLI_SCHEME_FLAG_SINCE = "0.3.0";
@@ -1803,7 +1803,7 @@ var init_gitlab_component_release = __esm({
       project: "plotwork/plotwork-component",
       /** The component's name: its template is `templates/<name>.yml`. */
       component: "plotwork",
-      version: "0.1.4",
+      version: "0.1.5",
       published: true
     };
     GITLAB_COMPONENT_PATH = `gitlab.com/${GITLAB_COMPONENT_RELEASE.project}/${GITLAB_COMPONENT_RELEASE.component}`;
@@ -1934,7 +1934,7 @@ var init_mcp_release = __esm({
     "use strict";
     MCP_RELEASE = {
       packageName: "@buun_group/plotwork-mcp",
-      version: "0.12.0"
+      version: "0.13.1"
     };
   }
 });
